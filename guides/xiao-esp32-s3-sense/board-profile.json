@@ -1,0 +1,293 @@
+{
+  "model": "Seeed Studio XIAO ESP32-S3 Sense",
+  "physicalRevision": null,
+  "baseSchematic": "V1.51 / 2026-06-11",
+  "expansionSchematic": "v1.2",
+  "verification": "Source checked; not physical hardware tested",
+  "headerPins": [
+    {
+      "label": "D0",
+      "gpio": 1,
+      "functionName": "ADC / GPIO",
+      "notes": ""
+    },
+    {
+      "label": "D1",
+      "gpio": 2,
+      "functionName": "ADC / GPIO",
+      "notes": ""
+    },
+    {
+      "label": "D2",
+      "gpio": 3,
+      "functionName": "ADC / GPIO",
+      "notes": "Boot strap; no external bias at reset"
+    },
+    {
+      "label": "D3",
+      "gpio": 4,
+      "functionName": "ADC / GPIO",
+      "notes": ""
+    },
+    {
+      "label": "D4",
+      "gpio": 5,
+      "functionName": "I²C SDA / ADC",
+      "notes": ""
+    },
+    {
+      "label": "D5",
+      "gpio": 6,
+      "functionName": "I²C SCL / ADC",
+      "notes": ""
+    },
+    {
+      "label": "D6",
+      "gpio": 43,
+      "functionName": "UART TX",
+      "notes": "MCU output"
+    },
+    {
+      "label": "D7",
+      "gpio": 44,
+      "functionName": "UART RX",
+      "notes": "MCU input"
+    },
+    {
+      "label": "D8",
+      "gpio": 7,
+      "functionName": "SPI SCLK / ADC",
+      "notes": "Shared SD"
+    },
+    {
+      "label": "D9",
+      "gpio": 8,
+      "functionName": "SPI MISO / ADC",
+      "notes": "Shared SD"
+    },
+    {
+      "label": "D10",
+      "gpio": 9,
+      "functionName": "SPI MOSI / ADC",
+      "notes": "Shared SD"
+    },
+    {
+      "label": "D11",
+      "gpio": 42,
+      "functionName": "GPIO / PDM clock",
+      "notes": "Expansion pad, no ADC; mic clock"
+    },
+    {
+      "label": "D12",
+      "gpio": 41,
+      "functionName": "GPIO / PDM data",
+      "notes": "Expansion pad, no ADC; mic data"
+    }
+  ],
+  "b2b": [
+    {
+      "contact": 1,
+      "signal": "NC"
+    },
+    {
+      "contact": 2,
+      "signal": "GPIO21 / SD CS"
+    },
+    {
+      "contact": 3,
+      "signal": "GPIO7 / SD SCK"
+    },
+    {
+      "contact": 4,
+      "signal": "GPIO8 / SD MISO"
+    },
+    {
+      "contact": 5,
+      "signal": "GPIO9 / SD MOSI"
+    },
+    {
+      "contact": 6,
+      "signal": "GPIO10 / XCLK"
+    },
+    {
+      "contact": 7,
+      "signal": "GPIO11 / Y8"
+    },
+    {
+      "contact": 8,
+      "signal": "GPIO12 / Y7"
+    },
+    {
+      "contact": 9,
+      "signal": "GPIO13 / PCLK"
+    },
+    {
+      "contact": 10,
+      "signal": "GPIO14 / Y6"
+    },
+    {
+      "contact": 11,
+      "signal": "GPIO15 / Y2"
+    },
+    {
+      "contact": 12,
+      "signal": "GPIO16 / Y5"
+    },
+    {
+      "contact": 13,
+      "signal": "GPIO17 / Y3"
+    },
+    {
+      "contact": 14,
+      "signal": "GPIO18 / Y4"
+    },
+    {
+      "contact": 15,
+      "signal": "VIN"
+    },
+    {
+      "contact": 16,
+      "signal": "GPIO21 / LED"
+    },
+    {
+      "contact": 17,
+      "signal": "GND"
+    },
+    {
+      "contact": 18,
+      "signal": "3V3"
+    },
+    {
+      "contact": 19,
+      "signal": "3V3"
+    },
+    {
+      "contact": 20,
+      "signal": "NC"
+    },
+    {
+      "contact": 21,
+      "signal": "GPIO48 / Y9"
+    },
+    {
+      "contact": 22,
+      "signal": "GPIO47 / HREF"
+    },
+    {
+      "contact": 23,
+      "signal": "GPIO38 / VSYNC"
+    },
+    {
+      "contact": 24,
+      "signal": "GPIO39 / SCL"
+    },
+    {
+      "contact": 25,
+      "signal": "GPIO40 / SDA"
+    },
+    {
+      "contact": 26,
+      "signal": "GPIO41 / PDM DATA"
+    },
+    {
+      "contact": 27,
+      "signal": "GPIO42 / PDM CLK"
+    },
+    {
+      "contact": 28,
+      "signal": "GND"
+    },
+    {
+      "contact": 29,
+      "signal": "GND"
+    },
+    {
+      "contact": 30,
+      "signal": "VIN"
+    }
+  ],
+  "camera": [
+    {
+      "gpio": 10,
+      "signal": "XCLK"
+    },
+    {
+      "gpio": 11,
+      "signal": "Y8"
+    },
+    {
+      "gpio": 12,
+      "signal": "Y7"
+    },
+    {
+      "gpio": 13,
+      "signal": "PCLK"
+    },
+    {
+      "gpio": 14,
+      "signal": "Y6"
+    },
+    {
+      "gpio": 15,
+      "signal": "Y2"
+    },
+    {
+      "gpio": 16,
+      "signal": "Y5"
+    },
+    {
+      "gpio": 17,
+      "signal": "Y3"
+    },
+    {
+      "gpio": 18,
+      "signal": "Y4"
+    },
+    {
+      "gpio": 38,
+      "signal": "VSYNC"
+    },
+    {
+      "gpio": 39,
+      "signal": "SCCB SCL"
+    },
+    {
+      "gpio": 40,
+      "signal": "SCCB SDA"
+    },
+    {
+      "gpio": 47,
+      "signal": "HREF"
+    },
+    {
+      "gpio": 48,
+      "signal": "Y9"
+    }
+  ],
+  "pdm": {
+    "clock": 42,
+    "data": 41
+  },
+  "sd": {
+    "cs": 21,
+    "sck": 7,
+    "miso": 8,
+    "mosi": 9
+  },
+  "usb": {
+    "dm": 19,
+    "dp": 20
+  },
+  "sources": {
+    "xiao": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+    "pins": "https://wiki.seeedstudio.com/xiao_esp32s3_pin_multiplexing/",
+    "camera": "https://wiki.seeedstudio.com/xiao_esp32s3_camera_usage/",
+    "mic": "https://wiki.seeedstudio.com/xiao_esp32s3_sense_mic/",
+    "sd": "https://wiki.seeedstudio.com/xiao_esp32s3_sense_filesystem/",
+    "main": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003753_XIAO%20ESP32S3%20Sense_V1.51_SCH_260611.pdf",
+    "exp": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Exp_Board_v1.2_SCH_PDF_260810.pdf",
+    "front": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Sense_front_pinout.png",
+    "rear": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Sense_back_pinout.png",
+    "usb": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-guides/usb-serial-jtag-console.html"
+  }
+}
