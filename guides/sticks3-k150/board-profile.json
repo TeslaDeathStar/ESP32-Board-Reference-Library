@@ -1,0 +1,363 @@
+{
+  "model": "M5Stack StickS3",
+  "sku": "K150",
+  "hardwareRevision": null,
+  "schematicRevision": "V0.6 dated 2025-11-11 (vendor filename; physical board revision not verified)",
+  "sources": {
+    "product": "https://docs.m5stack.com/en/core/StickS3",
+    "schematic": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1207/K150_Stick_S3_PRJ_V0.6_20251111_2025_11_17_16_10_24.pdf",
+    "mechanical": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1207/K150-sticks3.pdf",
+    "arduino": "https://docs.m5stack.com/en/arduino/m5sticks3/program",
+    "pmic": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1207/M5PM1_Datasheet_EN.pdf",
+    "unified": "https://github.com/m5stack/M5Unified",
+    "power": "https://github.com/m5stack/M5PM1",
+    "usb": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-guides/usb-serial-jtag-console.html",
+    "boot": "https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html"
+  },
+  "pins": [
+    {
+      "gpio": 0,
+      "signal": "Boot",
+      "group": "Hat2",
+      "note": "Strap; do not drive normal operation"
+    },
+    {
+      "gpio": 1,
+      "signal": "Hat2 pin 7",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 2,
+      "signal": "Hat2 pin 14",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 3,
+      "signal": "Hat2 pin 16",
+      "group": "Expansion",
+      "note": "Boot strap; avoid external bias"
+    },
+    {
+      "gpio": 4,
+      "signal": "Hat2 pin 4",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 5,
+      "signal": "Hat2 pin 2",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 6,
+      "signal": "Hat2 pin 6",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 7,
+      "signal": "Hat2 pin 8",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 8,
+      "signal": "Hat2 pin 9",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 9,
+      "signal": "Grove yellow",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 10,
+      "signal": "Grove white",
+      "group": "Expansion",
+      "note": "3.3 V GPIO"
+    },
+    {
+      "gpio": 11,
+      "signal": "KEY1",
+      "group": "Button",
+      "note": "Onboard input"
+    },
+    {
+      "gpio": 12,
+      "signal": "KEY2",
+      "group": "Button",
+      "note": "Onboard input"
+    },
+    {
+      "gpio": 13,
+      "signal": "PMIC IRQ",
+      "group": "Power",
+      "note": "Reserved for M5PM1 signaling"
+    },
+    {
+      "gpio": 14,
+      "signal": "I²S DAC data",
+      "group": "Audio",
+      "note": "MCU output to codec"
+    },
+    {
+      "gpio": 15,
+      "signal": "I²S LRCK",
+      "group": "Audio",
+      "note": "Audio clock"
+    },
+    {
+      "gpio": 16,
+      "signal": "I²S ADC data",
+      "group": "Audio",
+      "note": "MCU input from codec"
+    },
+    {
+      "gpio": 17,
+      "signal": "I²S BCLK",
+      "group": "Audio",
+      "note": "Audio clock"
+    },
+    {
+      "gpio": 18,
+      "signal": "I²S MCLK",
+      "group": "Audio",
+      "note": "Audio clock"
+    },
+    {
+      "gpio": 19,
+      "signal": "USB D−",
+      "group": "USB",
+      "note": "Native USB; reserved"
+    },
+    {
+      "gpio": 20,
+      "signal": "USB D+",
+      "group": "USB",
+      "note": "Native USB; reserved"
+    },
+    {
+      "gpio": 21,
+      "signal": "LCD reset",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 38,
+      "signal": "LCD backlight",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 39,
+      "signal": "LCD MOSI",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 40,
+      "signal": "LCD SCK",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 41,
+      "signal": "LCD chip select",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 42,
+      "signal": "IR receive",
+      "group": "IR",
+      "note": "RMT peripheral; speaker amp off"
+    },
+    {
+      "gpio": 43,
+      "signal": "Hat2 pin 10 / UART0 TX",
+      "group": "Expansion",
+      "note": "May share console/UART functionality"
+    },
+    {
+      "gpio": 44,
+      "signal": "Hat2 pin 12 / UART0 RX",
+      "group": "Expansion",
+      "note": "May share console/UART functionality"
+    },
+    {
+      "gpio": 45,
+      "signal": "LCD D/C",
+      "group": "Display",
+      "note": "Boot strap; reserved"
+    },
+    {
+      "gpio": 46,
+      "signal": "IR transmit",
+      "group": "IR",
+      "note": "Boot strap; reserved"
+    },
+    {
+      "gpio": 47,
+      "signal": "I²C SDA",
+      "group": "I²C",
+      "note": "Shared ES8311 (0x18), BMI270 (0x68), M5PM1 (0x6e)"
+    },
+    {
+      "gpio": 48,
+      "signal": "I²C SCL",
+      "group": "I²C",
+      "note": "Shared onboard I²C; reserved"
+    }
+  ],
+  "hat2": [
+    {
+      "leftPin": 1,
+      "leftSignal": "GND",
+      "rightPin": 2,
+      "rightSignal": "GPIO5"
+    },
+    {
+      "leftPin": 3,
+      "leftSignal": "EXT_5V",
+      "rightPin": 4,
+      "rightSignal": "GPIO4"
+    },
+    {
+      "leftPin": 5,
+      "leftSignal": "BOOT",
+      "rightPin": 6,
+      "rightSignal": "GPIO6"
+    },
+    {
+      "leftPin": 7,
+      "leftSignal": "GPIO1",
+      "rightPin": 8,
+      "rightSignal": "GPIO7"
+    },
+    {
+      "leftPin": 9,
+      "leftSignal": "GPIO8",
+      "rightPin": 10,
+      "rightSignal": "GPIO43"
+    },
+    {
+      "leftPin": 11,
+      "leftSignal": "BAT",
+      "rightPin": 12,
+      "rightSignal": "GPIO44"
+    },
+    {
+      "leftPin": 13,
+      "leftSignal": "3V3_L2",
+      "rightPin": 14,
+      "rightSignal": "GPIO2"
+    },
+    {
+      "leftPin": 15,
+      "leftSignal": "5V_IN",
+      "rightPin": 16,
+      "rightSignal": "GPIO3"
+    }
+  ],
+  "grove": [
+    {
+      "color": "black",
+      "signal": "GND"
+    },
+    {
+      "color": "red",
+      "signal": "5V (mode-controlled)"
+    },
+    {
+      "color": "yellow",
+      "signal": "GPIO9"
+    },
+    {
+      "color": "white",
+      "signal": "GPIO10"
+    }
+  ],
+  "components": [
+    {
+      "part": "ESP32-S3-PICO-1-N8R8",
+      "role": "MCU 240 MHz max, 8MB flash + 8MB octal PSRAM"
+    },
+    {
+      "part": "ST7789P3",
+      "role": "LCD controller, 135×240"
+    },
+    {
+      "part": "BMI270",
+      "role": "Six-axis IMU"
+    },
+    {
+      "part": "ES8311",
+      "role": "Mono 24-bit I²S audio codec"
+    },
+    {
+      "part": "MEMS microphone",
+      "role": "65 dB SNR (vendor specification)"
+    },
+    {
+      "part": "AW8737",
+      "role": "Speaker amplifier"
+    },
+    {
+      "part": "1 W / 8 Ω speaker",
+      "role": "Internal cavity speaker"
+    },
+    {
+      "part": "M5PM1",
+      "role": "Power management controller, I²C 0x6e"
+    },
+    {
+      "part": "250 mAh Li-ion battery",
+      "role": "Rechargeable internal battery"
+    },
+    {
+      "part": "IR transmitter and receiver",
+      "role": "Onboard; RMT receive restriction"
+    }
+  ],
+  "documentedIssues": [
+    {
+      "issue": "Battery voice reboot",
+      "workaround": "Vendor recommends below 75% volume when unplugged; begin quieter, verify peak draw"
+    },
+    {
+      "issue": "IR receiver not working",
+      "workaround": "Use RMT; speaker amplifier must be disabled; align TX/RX at least 30 cm apart"
+    },
+    {
+      "issue": "External 5V power conflict",
+      "workaround": "EXT_5V is output by default. Only USB or dedicated 5V_IN may supply power while in output mode. Do not connect two sources blindly."
+    },
+    {
+      "issue": "USB device not detected",
+      "workaround": "Use data cable, vendor download-mode sequence, release port in terminal; select correct USB serial device. No erase until backup verified."
+    },
+    {
+      "issue": "Early batch startup noise",
+      "workaround": "Manufacturer notes mild startup noise in some early runs; record serial/model and test on USB vs battery"
+    },
+    {
+      "issue": "HAT compatibility",
+      "workaround": "U156, U157, U080 mechanically incompatible per vendor; check Hat2 orientation and load"
+    },
+    {
+      "issue": "No microSD",
+      "workaround": "No SD slot specified for StickS3; stream audio in bounded buffers and avoid local session archives"
+    },
+    {
+      "issue": "No computer-control authority from USB",
+      "workaround": "Use approved host runner; USB CDC alone cannot authorize remote desktop control. No HID emulation or hidden input injection."
+    }
+  ],
+  "boardTestStatus": "Not hardware-tested; vendor documents reviewed",
+  "logicVoltage": "3.3 V nominal; never use 5 V logic directly"
+}

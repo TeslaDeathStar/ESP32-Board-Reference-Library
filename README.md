@@ -1,28 +1,20 @@
 # ESP32 Board Reference Library
-
-Model-specific, searchable offline hardware references for makers. Original diagrams, pin maps, source links, setup and recovery notes, known issues and machine-readable profiles. No firmware bundles, live deployment or private user inventory. Source checked does not mean hardware tested.
-
-## Published guides
-
-| Board | Status | Guide |
+ 
+A self-contained offline archive of model-specific board facts. Download the repository ZIP, extract it and open [index.html](index.html). Four complete local guide chapters are included; no vendor website or external script is needed for the diagrams, pin tables, component summaries, setup and troubleshooting. Manufacturer originals are linked as optional source references and local PDFs can be selected for offline viewing. 
+ 
+| Model | Local chapter | Scope |
 | --- | --- | --- |
-| M5Stack StickS3 K150 | Source checked; not hardware tested | [Separate StickS3 reference](https://github.com/TeslaDeathStar/M5Stack-StickS3-K150-Board-Reference) |
-| Seeed Studio XIAO ESP32-S3 Sense | Source checked; physical revision unconfirmed | [Guide](guides/xiao-esp32-s3-sense/README.md) · [HTML](guides/xiao-esp32-s3-sense/index.html) |
-
-## Variant identification / candidate guides
-
-| Family | Identify first | Primary reference |
-| --- | --- | --- |
-| LCDWiki 2.8-inch ESP32-S3 | ES3C28P capacitive or ES3N28P non-touch. Model-specific public guide not yet included. | [Official product source](https://www.lcdwiki.com/2.8inch_ESP32-S3_Display) |
-| M5Stack Cardputer | Original, v1.1 or ADV; compare labels, case, audio and expansion interfaces before selecting a pin map. | [Identification notes](CARDPUTER-VARIANTS.md) |
-
-Download this repo ZIP and open `index.html` locally. The printable XIAO guide is included; external guide/source links need internet. Vendor schematics/photos stay at their original source (save locally if offline access needed). No credentials, personal devices, host addresses, or proprietary vendor copies are included.
-
-## Evidence policy
-
-- Use exact manufacturer name + model/SKU + revision when known.
-- Separate hardware-tested facts, source-verified facts, proposed plans and unknowns.
-- Diagrams must distinguish physical orientation from logical numbering. No guessing, no generalizing across variants, no unpublished board pinouts.
-- Treat GPIO voltage, pin mux, shared buses, boot straps and power rail direction as safety-critical.
-- Document source URLs, document revision, date and limits. Link original vendor material rather than mirror it without license review.
-- Before filing public issues, redact serial numbers, Wi-Fi/provider credentials, private paths, IPs, account information and personal photos.
+| M5Stack StickS3 K150 | [Offline guide](guides/sticks3-k150/index.html) · [README](guides/sticks3-k150/README.md) | 135×240 · audio · Hat2 / Grove · 8MB flash+8MB PSRAM |
+| Seeed XIAO ESP32-S3 Sense | [Offline guide](guides/xiao-esp32-s3-sense/index.html) · [README](guides/xiao-esp32-s3-sense/README.md) | Camera, microphone and microSD · B2B pin map |
+| LCDWiki ES3C28P | [Offline guide](guides/es3c28p/index.html) · [README](guides/es3c28p/README.md) | 2.8″ capacitive touchscreen · GPIO / connector / SDMMC map |
+| M5Stack Cardputer-Adv K132-Adv | [Offline guide](guides/cardputer-adv-k132/index.html) · [README](guides/cardputer-adv-k132/README.md) | 56 keys · audio, SD, Cap-Bus · 8MB flash |
+ 
+[Cardputer variant identification](CARDPUTER-VARIANTS.md). All four are documentation-source checked, not hardware-tested. A listed model does not guarantee the exact unit's PCB revision. Do not use another board's pinout. 
+ 
+## Safety and evidence
+- Verify exact SKU and the actual board marking. Use 3.3V logic unless a precise documented exception applies; power rail voltage is not GPIO voltage.
+- Pin mapping is by documented schematic/connector numbering, not inferred physical orientation. Preserve boot straps, peripheral multiplexing, and USB pins.
+- Diagrams are independent approximate reference illustrations. Major part lists are not complete purchasing BOMs.
+- Before flashing or modifying a solder link, verify board, firmware and backup, and obtain authorization. No hardware modifications or firmware runs are performed by these docs.
+- Never publish personal device details, keys, network addresses, serials, log dumps or private photos.
+- Vendor files are linked and credited. Redistribution only for an explicitly licensed original with attribution; see `ASSET-PROVENANCE.md`.

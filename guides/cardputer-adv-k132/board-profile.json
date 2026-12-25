@@ -1,0 +1,331 @@
+{
+  "model": "M5Stack Cardputer-Adv",
+  "sku": "K132-Adv",
+  "boardRevision": null,
+  "sourceStatus": "Manufacturer pin map and schematics reviewed; physical hardware not tested",
+  "gpio": [
+    {
+      "gpio": 0,
+      "signal": "BOOT",
+      "group": "Boot",
+      "note": "Strap; physical boot control"
+    },
+    {
+      "gpio": 1,
+      "signal": "Grove white",
+      "group": "Expansion",
+      "note": "3.3 V logic"
+    },
+    {
+      "gpio": 2,
+      "signal": "Grove yellow",
+      "group": "Expansion",
+      "note": "3.3 V logic"
+    },
+    {
+      "gpio": 3,
+      "signal": "Cap RESET",
+      "group": "Expansion",
+      "note": "Boot strap"
+    },
+    {
+      "gpio": 4,
+      "signal": "Cap INT",
+      "group": "Expansion",
+      "note": "Module-specific function"
+    },
+    {
+      "gpio": 5,
+      "signal": "Cap CS",
+      "group": "Expansion",
+      "note": "Module-specific chip select"
+    },
+    {
+      "gpio": 6,
+      "signal": "Cap BUSY",
+      "group": "Expansion",
+      "note": "Module-specific function"
+    },
+    {
+      "gpio": 8,
+      "signal": "I²C SDA",
+      "group": "I²C",
+      "note": "Shared ES8311, BMI270, TCA8418 and Cap"
+    },
+    {
+      "gpio": 9,
+      "signal": "I²C SCL",
+      "group": "I²C",
+      "note": "Shared ES8311, BMI270, TCA8418 and Cap"
+    },
+    {
+      "gpio": 10,
+      "signal": "Battery ADC",
+      "group": "Power",
+      "note": "Read only"
+    },
+    {
+      "gpio": 11,
+      "signal": "Keyboard INT",
+      "group": "Keyboard",
+      "note": "TCA8418"
+    },
+    {
+      "gpio": 12,
+      "signal": "SD CS",
+      "group": "SD",
+      "note": "Dedicated onboard card select"
+    },
+    {
+      "gpio": 13,
+      "signal": "Cap UART TX",
+      "group": "Expansion",
+      "note": "MCU output"
+    },
+    {
+      "gpio": 14,
+      "signal": "SD MOSI / Cap MOSI",
+      "group": "SPI",
+      "note": "Shared bus"
+    },
+    {
+      "gpio": 15,
+      "signal": "Cap UART RX",
+      "group": "Expansion",
+      "note": "MCU input"
+    },
+    {
+      "gpio": 19,
+      "signal": "USB D−",
+      "group": "USB",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 20,
+      "signal": "USB D+",
+      "group": "USB",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 33,
+      "signal": "LCD RST",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 34,
+      "signal": "LCD RS/DC",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 35,
+      "signal": "LCD DAT",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 36,
+      "signal": "LCD SCK",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 37,
+      "signal": "LCD CS",
+      "group": "Display",
+      "note": "Reserved"
+    },
+    {
+      "gpio": 38,
+      "signal": "LCD BL / RGB power enable",
+      "group": "Display",
+      "note": "Shared power enable; not free GPIO"
+    },
+    {
+      "gpio": 39,
+      "signal": "SD MISO / Cap MISO",
+      "group": "SPI",
+      "note": "Shared bus"
+    },
+    {
+      "gpio": 40,
+      "signal": "SD CLK / Cap SCK",
+      "group": "SPI",
+      "note": "Shared bus"
+    },
+    {
+      "gpio": 41,
+      "signal": "I²S SCLK",
+      "group": "Audio",
+      "note": "Bit clock"
+    },
+    {
+      "gpio": 42,
+      "signal": "I²S DSDIN",
+      "group": "Audio",
+      "note": "MCU output to codec playback"
+    },
+    {
+      "gpio": 43,
+      "signal": "I²S LRCK",
+      "group": "Audio",
+      "note": "Frame clock; not free UART0 TX"
+    },
+    {
+      "gpio": 44,
+      "signal": "IR TX",
+      "group": "IR",
+      "note": "Not free UART0 RX"
+    },
+    {
+      "gpio": 46,
+      "signal": "I²S ASDOUT",
+      "group": "Audio",
+      "note": "MCU input from codec capture; boot strap"
+    }
+  ],
+  "capBus": [
+    {
+      "pin": 1,
+      "signal": "G3 RESET"
+    },
+    {
+      "pin": 2,
+      "signal": "5VIN"
+    },
+    {
+      "pin": 3,
+      "signal": "G4 INT"
+    },
+    {
+      "pin": 4,
+      "signal": "GND"
+    },
+    {
+      "pin": 5,
+      "signal": "G6 BUSY"
+    },
+    {
+      "pin": 6,
+      "signal": "5VOUT"
+    },
+    {
+      "pin": 7,
+      "signal": "G40 SCK"
+    },
+    {
+      "pin": 8,
+      "signal": "G8 SDA"
+    },
+    {
+      "pin": 9,
+      "signal": "G14 MOSI"
+    },
+    {
+      "pin": 10,
+      "signal": "G9 SCL"
+    },
+    {
+      "pin": 11,
+      "signal": "G39 MISO"
+    },
+    {
+      "pin": 12,
+      "signal": "G13 UART TX"
+    },
+    {
+      "pin": 13,
+      "signal": "G5 CS"
+    },
+    {
+      "pin": 14,
+      "signal": "G15 UART RX"
+    }
+  ],
+  "grove": [
+    [
+      "black",
+      "GND"
+    ],
+    [
+      "red",
+      "5V"
+    ],
+    [
+      "yellow",
+      "GPIO2"
+    ],
+    [
+      "white",
+      "GPIO1"
+    ]
+  ],
+  "majorParts": [
+    [
+      "Stamp-S3A",
+      "ESP32-S3FN8 processor, 8MB flash"
+    ],
+    [
+      "ST7789V2",
+      "1.14 inch LCD, 240 × 135"
+    ],
+    [
+      "TCA8418RTWR",
+      "I²C 56-key scanner"
+    ],
+    [
+      "ES8311",
+      "Audio codec"
+    ],
+    [
+      "NS4150B",
+      "Speaker amplifier"
+    ],
+    [
+      "MSM381A3729H9BPC",
+      "MEMS microphone, schematic U8"
+    ],
+    [
+      "BMI270",
+      "6-axis IMU, schematic 0x69"
+    ],
+    [
+      "TP4057",
+      "Battery charging chip"
+    ],
+    [
+      "SY7088",
+      "Boost regulator"
+    ],
+    [
+      "SY8089",
+      "3.3V supply regulator"
+    ],
+    [
+      "CN809J",
+      "Supervisor"
+    ],
+    [
+      "IR emitter",
+      "TX only"
+    ],
+    [
+      "1W / 8Ω speaker",
+      "Onboard audio output"
+    ],
+    [
+      "1500mAh lithium battery",
+      "Manufacturer switched from 1750mAh on 2026-07-13; verify unit"
+    ]
+  ],
+  "sources": {
+    "product": "https://docs.m5stack.com/en/core/Cardputer-Adv",
+    "schematic": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1178/Sch_M5CardputerAdv_v1.0_2025_06_20_17_19_58.pdf",
+    "stamp": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf",
+    "mechanical": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1178/K132-Adv-cardputer-ADV.pdf",
+    "library": "https://github.com/m5stack/M5Cardputer",
+    "original": "https://docs.m5stack.com/en/core/Cardputer",
+    "v11": "https://docs.m5stack.com/en/core/Cardputer_v1.1"
+  }
+}

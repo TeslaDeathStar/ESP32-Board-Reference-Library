@@ -1,0 +1,433 @@
+{
+  "model": "ES3C28P",
+  "variant": "capacitive touch (not ES3N28P)",
+  "physicalPCBRevision": null,
+  "sourceDate": "2026-12-25",
+  "status": "Source checked; physical PCB revision not verified; no hardware test",
+  "logicVoltageMax": 3.3,
+  "pins": [
+    {
+      "gpio": "0",
+      "signal": "BOOT",
+      "group": "Boot",
+      "direction": "Input, active low",
+      "note": "Strap; do not drive during reset",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "1",
+      "signal": "Speaker amp enable",
+      "group": "Audio",
+      "direction": "Active low",
+      "note": "Onboard amplifier; reserved",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "2",
+      "signal": "P3 pin 1",
+      "group": "Expansion",
+      "direction": "GPIO",
+      "note": "3.3 V only",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "3",
+      "signal": "P3 pin 2",
+      "group": "Expansion",
+      "direction": "GPIO",
+      "note": "Boot strap; avoid external bias during reset",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "4",
+      "signal": "I2S MCLK",
+      "group": "Audio",
+      "direction": "MCU output",
+      "note": "ES8311",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "5",
+      "signal": "I2S BCLK",
+      "group": "Audio",
+      "direction": "MCU clock",
+      "note": "ES8311",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "6",
+      "signal": "I2S DIN",
+      "group": "Audio",
+      "direction": "MCU input",
+      "note": "Codec ASDOUT → MCU; microphone capture",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "7",
+      "signal": "I2S LRCK",
+      "group": "Audio",
+      "direction": "MCU clock",
+      "note": "ES8311",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "8",
+      "signal": "I2S DOUT",
+      "group": "Audio",
+      "direction": "MCU output",
+      "note": "MCU → codec DSDIN; playback",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "9",
+      "signal": "Battery ADC",
+      "group": "Power",
+      "direction": "Input only",
+      "note": "200 kΩ / 200 kΩ onboard divider",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "10",
+      "signal": "TFT CS",
+      "group": "Display",
+      "direction": "Active low",
+      "note": "SPI chip select",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "11",
+      "signal": "TFT MOSI",
+      "group": "Display",
+      "direction": "MCU output",
+      "note": "SPI data",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "12",
+      "signal": "TFT SCLK",
+      "group": "Display",
+      "direction": "MCU output",
+      "note": "SPI clock",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "13",
+      "signal": "TFT MISO",
+      "group": "Display",
+      "direction": "MCU input",
+      "note": "SPI data",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "14",
+      "signal": "P3 pin 3",
+      "group": "Expansion",
+      "direction": "GPIO",
+      "note": "3.3 V only",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "15",
+      "signal": "I²C SCL",
+      "group": "Touch / I²C",
+      "direction": "Clock",
+      "note": "Shared touch + audio codec + P4",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "16",
+      "signal": "I²C SDA",
+      "group": "Touch / I²C",
+      "direction": "Bidirectional",
+      "note": "Shared touch + audio codec + P4",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "17",
+      "signal": "Touch INT",
+      "group": "Touch / I²C",
+      "direction": "Input, active low",
+      "note": "FT6336G",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "18",
+      "signal": "Touch RESET",
+      "group": "Touch / I²C",
+      "direction": "Active low",
+      "note": "FT6336G",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "19",
+      "signal": "USB D−",
+      "group": "USB",
+      "direction": "Native USB",
+      "note": "Reserved",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "20",
+      "signal": "USB D+",
+      "group": "USB",
+      "direction": "Native USB",
+      "note": "Reserved",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "21",
+      "signal": "P3 pin 4",
+      "group": "Expansion",
+      "direction": "GPIO",
+      "note": "3.3 V only",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "38",
+      "signal": "SD CLK",
+      "group": "SD card",
+      "direction": "SDMMC",
+      "note": "Reserved while SD active",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "39",
+      "signal": "SD D0",
+      "group": "SD card",
+      "direction": "SDMMC",
+      "note": "Reserved while SD active",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "40",
+      "signal": "SD CMD",
+      "group": "SD card",
+      "direction": "SDMMC",
+      "note": "Reserved while SD active",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "41",
+      "signal": "SD D1",
+      "group": "SD card",
+      "direction": "SDMMC",
+      "note": "Reserved while SD active",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "42",
+      "signal": "RGB LED",
+      "group": "LED",
+      "direction": "Data output",
+      "note": "Addressable LED",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "43",
+      "signal": "UART TX",
+      "group": "UART",
+      "direction": "MCU output",
+      "note": "P2 pin 3; schematic direction",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "44",
+      "signal": "UART RX",
+      "group": "UART",
+      "direction": "MCU input",
+      "note": "P2 pin 4; schematic direction",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "45",
+      "signal": "TFT backlight",
+      "group": "Display",
+      "direction": "High = on",
+      "note": "Boot strap GPIO; reserved",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "46",
+      "signal": "TFT D/C",
+      "group": "Display",
+      "direction": "MCU output",
+      "note": "Boot strap GPIO; reserved",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "47",
+      "signal": "SD D3",
+      "group": "SD card",
+      "direction": "SDMMC",
+      "note": "Reserved while SD active",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "48",
+      "signal": "SD D2",
+      "group": "SD card",
+      "direction": "SDMMC",
+      "note": "Reserved while SD active",
+      "source": "Manufacturer schematic and product pinout"
+    },
+    {
+      "gpio": "EN",
+      "signal": "Reset / TFT reset",
+      "group": "Boot",
+      "direction": "Active low",
+      "note": "Shared hardware reset; not an ordinary GPIO",
+      "source": "Manufacturer schematic and product pinout"
+    }
+  ],
+  "connectors": [
+    {
+      "id": "P2",
+      "name": "UART",
+      "location": "Right edge",
+      "pinout": "1: UART +5V switched via Q5 • 2: GND • 3: GPIO43 TX (MCU out) • 4: GPIO44 RX (MCU in)",
+      "note": "Use a 3.3V UART interface; pin 1 is not a logic pin or a recommended external power input."
+    },
+    {
+      "id": "P3",
+      "name": "Expansion",
+      "location": "Upper left",
+      "pinout": "1: GPIO2 • 2: GPIO3 • 3: GPIO14 • 4: GPIO21",
+      "note": "No power/GND pins on this four-pin connector. GPIO3 is a strap."
+    },
+    {
+      "id": "P4",
+      "name": "I²C",
+      "location": "Left edge",
+      "pinout": "1: 3.3V • 2: GND • 3: GPIO15 SCL • 4: GPIO16 SDA",
+      "note": "Shared bus; FT6336G 0x38, ES8311 0x18. Check address conflicts and pull-ups."
+    },
+    {
+      "id": "P1",
+      "name": "Internal touch FPC",
+      "location": "Internal",
+      "pinout": "1: 3.3V • 2: SCL • 3: SDA • 4: INT/GPIO17 • 5: RESET/GPIO18 • 6: GND",
+      "note": "Internal touchscreen connector, not general-purpose accessory port."
+    },
+    {
+      "id": "JP1",
+      "name": "Battery",
+      "location": "Lower right",
+      "pinout": "1: BAT+ • 2: GND",
+      "note": "Compatible single-cell 3.7V Li-poly only; verify plug polarity against fitted board."
+    },
+    {
+      "id": "JP3",
+      "name": "Speaker",
+      "location": "Lower left",
+      "pinout": "1: SP− • 2: SP+",
+      "note": "Differential output. Do not ground either speaker terminal; verify speaker load."
+    }
+  ],
+  "components": [
+    {
+      "reference": "U7",
+      "part": "ESP32-S3R8",
+      "role": "SoC + 8MB PSRAM",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "W1",
+      "part": "25VQ128",
+      "role": "16 MB SPI flash",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "U5",
+      "part": "ES8311",
+      "role": "I²S audio codec",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "U6",
+      "part": "SC8002B",
+      "role": "Speaker amplifier",
+      "evidence": "Schematic; vendor page links FM8002E data sheet; verify fitted IC"
+    },
+    {
+      "reference": "U2",
+      "part": "TP4054_C668215",
+      "role": "Li-ion charging controller",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "U3/U4",
+      "part": "ME6217C33M5G",
+      "role": "3.3 V regulators",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "MIC1",
+      "part": "LMA2718B381-OA7",
+      "role": "Microphone",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "LED2",
+      "part": "XL-5050RGBC-WS2812B",
+      "role": "Addressable RGB LED",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "Q4",
+      "part": "BSS138",
+      "role": "Backlight transistor",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "Q3/Q5",
+      "part": "SL2305",
+      "role": "Power switches",
+      "evidence": "Schematic"
+    },
+    {
+      "reference": "QD1",
+      "part": "QD2833",
+      "role": "LCD assembly connector",
+      "evidence": "Schematic; wiki controller ILI9341V"
+    },
+    {
+      "reference": "Touch",
+      "part": "FT6336G",
+      "role": "Capacitive touch controller",
+      "evidence": "Manufacturer pinout; I²C 0x38"
+    },
+    {
+      "reference": "Display",
+      "part": "ILI9341V",
+      "role": "240×320 SPI display",
+      "evidence": "Manufacturer product page"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LCDWiki board page",
+      "url": "https://www.lcdwiki.com/2.8inch_ESP32-S3_Display",
+      "evidence": "Manufacturer specification and complete resource index; revision dated 2026-11-27"
+    },
+    {
+      "title": "Pinned wiki revision",
+      "url": "https://www.lcdwiki.com/index.php?title=2.8inch_ESP32-S3_Display&oldid=6315",
+      "evidence": "Versioned source"
+    },
+    {
+      "title": "Complete schematic (PDF)",
+      "url": "https://www.lcdwiki.com/res/ES3C28P/2.8inch_ESP32-S3_Display_Schematic.pdf",
+      "evidence": "Verified single A3 sheet, drawing date 2025-06-11; schematic revision field blank"
+    },
+    {
+      "title": "Mechanical drawing (PDF)",
+      "url": "https://www.lcdwiki.com/res/ES3C28P/ES3C28P_Size.pdf",
+      "evidence": "Verified ES3C28P V1.0 drawing, date 2025-06-11"
+    },
+    {
+      "title": "Manufacturer user manual (PDF)",
+      "url": "https://www.lcdwiki.com/res/ES3C28P/2.8inch_IPS_ESP32-S3_ES3C28P_ES3N28P_User_Manual.pdf",
+      "evidence": "Listed by manufacturer; document body not verified"
+    }
+  ]
+}
