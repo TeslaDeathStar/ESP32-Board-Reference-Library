@@ -13,6 +13,8 @@ A self-contained offline archive of model-specific board facts. Download the rep
 
 [Display and power accessories](accessories/index.html) · [Text reference](accessories/README.md): ELEGOO SSD1306 OLED, AMS1117-3.3 module and DIANN 2.8-inch ILI9341 TFT. Includes Grove wiring and an independent diagram, voltage checks and touch/SPI verification notes.
 
+[Maker parts catalog](accessories/catalog.html) · [Text catalog](accessories/CATALOG.md): development boards, displays, audio, interfaces, power, relays, prototype supplies and cooling.
+
 [Cardputer variant identification](CARDPUTER-VARIANTS.md). All four are documentation-source checked, not hardware-tested. A listed model does not guarantee the exact unit's PCB revision. Do not use another board's pinout. 
  
 ## Safety and evidence
