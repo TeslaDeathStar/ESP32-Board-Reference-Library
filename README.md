@@ -1,6 +1,6 @@
 # ESP32 Board Reference Library
  
-A self-contained offline archive of model-specific board facts. Download the repository ZIP, extract it and open [index.html](index.html). Four complete local guide chapters are included; no vendor website or external script is needed for the diagrams, pin tables, component summaries, setup and troubleshooting. Manufacturer originals are linked as optional source references and local PDFs can be selected for offline viewing. 
+A self-contained offline archive of model-specific board facts. Download the repository ZIP, extract it and open [index.html](index.html). Four complete local board-guide chapters and an accessory reference are included; no vendor website or external script is needed for the diagrams, pin tables, component summaries, setup and troubleshooting. Manufacturer originals are linked as optional source references and local PDFs can be selected for offline viewing. 
  
 | Model | Local chapter | Scope |
 | --- | --- | --- |
@@ -9,6 +9,10 @@ A self-contained offline archive of model-specific board facts. Download the rep
 | LCDWiki ES3C28P | [Offline guide](guides/es3c28p/index.html) · [README](guides/es3c28p/README.md) | 2.8″ capacitive touchscreen · GPIO / connector / SDMMC map |
 | M5Stack Cardputer-Adv K132-Adv | [Offline guide](guides/cardputer-adv-k132/index.html) · [README](guides/cardputer-adv-k132/README.md) | 56 keys · audio, SD, Cap-Bus · 8MB flash |
  
+## Accessories
+
+[Display and power accessories](accessories/index.html) · [Text reference](accessories/README.md): ELEGOO SSD1306 OLED, AMS1117-3.3 module and DIANN 2.8-inch ILI9341 TFT. Includes Grove wiring and an independent diagram, voltage checks and touch/SPI verification notes.
+
 [Cardputer variant identification](CARDPUTER-VARIANTS.md). All four are documentation-source checked, not hardware-tested. A listed model does not guarantee the exact unit's PCB revision. Do not use another board's pinout. 
  
 ## Safety and evidence
